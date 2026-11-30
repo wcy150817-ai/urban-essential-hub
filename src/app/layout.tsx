@@ -54,11 +54,15 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className="min-h-full flex flex-col bg-slate-50 text-slate-900 selection:bg-blue-600 selection:text-white">
+      <body
+        suppressHydrationWarning
+        className="min-h-full flex flex-col bg-slate-50 text-slate-900 selection:bg-blue-600 selection:text-white"
+      >
         {children}
         <script
           type="text/javascript"
           src="https://s.skimresources.com/js/313912X1802674.skimlinks.js"
+          defer
         />
       </body>
     </html>
