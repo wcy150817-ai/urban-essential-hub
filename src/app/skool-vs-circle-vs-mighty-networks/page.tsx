@@ -187,13 +187,13 @@ export default function SkoolVsCircleVsMightyPage() {
           <div
             dangerouslySetInnerHTML={{
               __html:
-                '<a href="https://bbux.me/P9xAgpccg" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#4f46e5;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Build High-Converting Community Landing Pages on Unbounce (CPS) &rarr;</a>',
+                '<a href="https://bbux.me/P9xAgpccg" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#4f46e5;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Build High-Converting Community Landing Pages on Unbounce &rarr;</a>',
             }}
           />
           <div
             dangerouslySetInnerHTML={{
               __html:
-                '<a href="https://bbux.me/r9xBvo61g" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#0f172a;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Hire Community Setup &amp; Course Video Editors on Fiverr (CPS) &rarr;</a>',
+                '<a href="https://bbux.me/W9xzd5JT" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#0f172a;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Automate Community Onboarding &amp; Course Email Funnels with GetResponse &rarr;</a>',
             }}
           />
         </div>
@@ -447,7 +447,7 @@ export default function SkoolVsCircleVsMightyPage() {
           <div
             dangerouslySetInnerHTML={{
               __html:
-                '<a href="https://bbux.me/P9xAgpccg" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#4f46e5;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Test Unbounce Conversion Landing Pages (CPS) &rarr;</a>',
+                '<a href="https://bbux.me/P9xAgpccg" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#4f46e5;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Test Unbounce Conversion Landing Pages &rarr;</a>',
             }}
           />
           <div

@@ -210,7 +210,7 @@ export default function BestVirtualPhonePage() {
                 style={{ backgroundColor: "#2563eb", color: "#ffffff" }}
                 className="text-xs font-bold px-3 py-1.5 rounded-lg transition"
               >
-                Explore Nextiva (CPS) &rarr;
+                Explore Nextiva &rarr;
               </a>
             </div>
           </div>
@@ -235,7 +235,7 @@ export default function BestVirtualPhonePage() {
                 style={{ backgroundColor: "#4f46e5", color: "#ffffff" }}
                 className="text-xs font-bold px-3 py-1.5 rounded-lg transition"
               >
-                Compare RingCentral (CPS) &rarr;
+                Compare RingCentral &rarr;
               </a>
             </div>
           </div>
@@ -532,7 +532,7 @@ export default function BestVirtualPhonePage() {
               style={{ backgroundColor: "#2563eb", color: "#ffffff" }}
               className="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-white font-extrabold rounded-xl transition text-sm shadow-lg w-full sm:w-auto"
             >
-              Compare Nextiva Business Phone (CPS) &rarr;
+              Compare Nextiva Business Phone &rarr;
             </a>
             <a
               href="https://bbux.me/T9xB3lv3T"
@@ -542,7 +542,7 @@ export default function BestVirtualPhonePage() {
               style={{ backgroundColor: "#4f46e5", color: "#ffffff" }}
               className="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-white font-extrabold rounded-xl transition text-sm shadow-lg w-full sm:w-auto"
             >
-              Explore RingCentral Cloud PBX (CPS) &rarr;
+              Explore RingCentral Cloud PBX &rarr;
             </a>
             <a
               href="https://bbux.me/xarL1T8Ga"

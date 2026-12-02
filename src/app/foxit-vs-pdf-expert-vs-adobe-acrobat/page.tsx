@@ -169,8 +169,8 @@ export default function FoxitVsPdfExpertVsAdobePage() {
           </div>
 
           <div className="flex flex-wrap gap-3 my-6">
-            <div dangerouslySetInnerHTML={{ __html: '<a href="https://pbee.me/R21i8dEeC" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#059669;color:#ffffff !important;font-weight:700;padding:12px 20px;border-radius:10px;text-decoration:none;font-size:14px;">Compare Foxit PDF Editor Business Plans (CPS) &rarr;</a>' }} />
-            <div dangerouslySetInnerHTML={{ __html: '<a href="https://bbux.me/HarMzBd3Z" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#4f46e5;color:#ffffff !important;font-weight:700;padding:12px 20px;border-radius:10px;text-decoration:none;font-size:14px;">Try PDFFiller Cloud Redaction &amp; eSign Suite (CPS) &rarr;</a>' }} />
+            <div dangerouslySetInnerHTML={{ __html: '<a href="https://pbee.me/R21i8dEeC" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#059669;color:#ffffff !important;font-weight:700;padding:12px 20px;border-radius:10px;text-decoration:none;font-size:14px;">Compare Foxit PDF Editor Business Plans &rarr;</a>' }} />
+            <div dangerouslySetInnerHTML={{ __html: '<a href="https://bbux.me/HarMzBd3Z" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#4f46e5;color:#ffffff !important;font-weight:700;padding:12px 20px;border-radius:10px;text-decoration:none;font-size:14px;">Try PDFFiller Cloud Redaction &amp; eSign Suite &rarr;</a>' }} />
             <div dangerouslySetInnerHTML={{ __html: '<a href="https://bbux.me/ZarL9LTTT" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#0f172a;color:#ffffff !important;font-weight:700;padding:12px 20px;border-radius:10px;text-decoration:none;font-size:14px;">Check Adobe Acrobat Pro Official Plans &rarr;</a>' }} />
           </div>
         </section>

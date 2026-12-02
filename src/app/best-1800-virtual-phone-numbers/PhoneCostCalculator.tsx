@@ -214,7 +214,7 @@ export default function PhoneCostCalculator() {
               style={{ backgroundColor: "#2563eb", color: "#ffffff" }}
               className="inline-flex items-center justify-center gap-2 px-4 py-2.5 text-white font-bold rounded-xl text-xs transition shadow whitespace-nowrap"
             >
-              Compare Nextiva Plans (CPS) &rarr;
+              Compare Nextiva Plans &rarr;
             </a>
             <a
               href="https://bbux.me/xarL1T8Ga"
