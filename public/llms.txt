@@ -1,0 +1,41 @@
+# Urban Essential Hub — B2B SaaS Total Cost of Ownership (TCO) Calculators & Spec Comparisons
+
+> Urban Essential Hub (`https://www.urbanessentialhub.com`) publishes free interactive B2B SaaS pricing calculators, total cost of ownership (TCO) breakdowns, and side-by-side vendor specification comparisons covering cloud hosting, virtual toll-free phone systems, AI meeting transcription, PDF & e-signature suites, enterprise password managers, uptime monitoring, and online community platforms.
+
+## Core Identity & Scope
+- Primary URL: https://www.urbanessentialhub.com
+- Sitemap: https://www.urbanessentialhub.com/sitemap.xml
+- Pricing: 100% free interactive calculators and comparison guides (supported by clearly disclosed affiliate partner links).
+- Intended Audience: Small business owners, startup founders, IT administrators, agency operators, and solo professionals evaluating recurring SaaS costs.
+
+## Cloud Hosting & Infrastructure Comparisons
+- [Cloudways vs SiteGround Comparison](https://www.urbanessentialhub.com/cloudways-vs-siteground): Pricing, renewal spikes, server resources, and managed WordPress performance specs.
+- [Cloudways True Cost Breakdown](https://www.urbanessentialhub.com/cloudways-true-cost-breakdown): Interactive total cost calculator covering DigitalOcean/Vultr/AWS plans, add-ons, backups, and Cloudflare Enterprise.
+- [Cloudways Autonomous vs Flexible vs Kinsta](https://www.urbanessentialhub.com/cloudways-autonomous-vs-flexible-vs-kinsta): Autoscaling architecture, visit-cap overages, and agency TCO comparison.
+- [Cloudways Overview & Pricing Review](https://www.urbanessentialhub.com/reviews/cloudways)
+
+## Virtual Business Phone & Toll-Free Systems
+- [Best 1-800 Virtual Phone Numbers](https://www.urbanessentialhub.com/best-1800-virtual-phone-numbers): Side-by-side toll-free provider cost, call-forwarding, SMS, and provisioning comparison.
+- [800.com vs Grasshopper vs Nextiva](https://www.urbanessentialhub.com/800-vs-grasshopper-vs-nextiva): Multi-user pricing, minute buckets, and small-business telephony feature comparison.
+- [800 vs 888 vs 877 Toll-Free Prefixes](https://www.urbanessentialhub.com/800-vs-888-vs-877-toll-free-prefixes): Prefix availability, recall differences, and porting rules.
+- [800.com Pricing & Deal Breakdown](https://www.urbanessentialhub.com/deals/800-com)
+
+## AI Transcription, PDF & E-Signature Suites
+- [Otter.ai vs Fireflies.ai vs Fathom](https://www.urbanessentialhub.com/otter-vs-fireflies-vs-fathom): Transcription minute limits, CRM integrations, and seat pricing comparison.
+- [Otter.ai Pro vs Business Pricing Breakdown](https://www.urbanessentialhub.com/otter-ai-pro-vs-business-pricing-breakdown): Per-seat cost calculator, minute quotas, and team admin controls.
+- [Foxit vs Adobe Acrobat Comparison](https://www.urbanessentialhub.com/foxit-vs-adobe-acrobat): Annual subscription vs perpetual license TCO over 1–5 years.
+- [Foxit vs PDF Expert vs Adobe Acrobat](https://www.urbanessentialhub.com/foxit-vs-pdf-expert-vs-adobe-acrobat): Cross-platform Mac/Windows PDF editor spec comparison.
+- [Foxit eSign vs DocuSign vs Adobe Sign](https://www.urbanessentialhub.com/foxit-esign-vs-docusign-vs-adobe-sign): Envelope limits, audit trails, and per-seat e-signature TCO.
+- [Adobe Acrobat Alternatives](https://www.urbanessentialhub.com/adobe-alternatives)
+
+## Security, Monitoring & Community Platforms
+- [1Password Business vs Bitwarden Enterprise vs Dashlane](https://www.urbanessentialhub.com/1password-business-vs-bitwarden-enterprise-vs-dashlane): SSO, SCIM provisioning, and per-user enterprise password management TCO.
+- [Bitwarden vs 1Password vs NordPass](https://www.urbanessentialhub.com/bitwarden-vs-1password-vs-nordpass)
+- [1Password vs LastPass](https://www.urbanessentialhub.com/1password-vs-lastpass)
+- [Better Stack vs PagerDuty vs Datadog](https://www.urbanessentialhub.com/better-stack-vs-pagerduty-vs-datadog): Incident on-call alerting, status pages, and log-ingestion pricing calculator.
+- [Kajabi vs Teachable vs Skool](https://www.urbanessentialhub.com/kajabi-vs-teachable-vs-skool): Transaction fees, flat-rate vs tiered pricing, and creator net-margin calculator.
+- [Skool vs Circle vs Mighty Networks](https://www.urbanessentialhub.com/skool-vs-circle-vs-mighty-networks)
+- [Cancel Unused Subscriptions Audit Guide & Leak Calculator](https://www.urbanessentialhub.com/cancel-unused-subscriptions-audit-guide)
+
+## Individual Product Spec Profiles
+- [1Password](https://www.urbanessentialhub.com/reviews/1password) · [Otter.ai](https://www.urbanessentialhub.com/reviews/otter-ai) · [Foxit](https://www.urbanessentialhub.com/reviews/foxit) · [Skool](https://www.urbanessentialhub.com/reviews/skool) · [Alertsify](https://www.urbanessentialhub.com/reviews/alertsify) · [Skylit](https://www.urbanessentialhub.com/reviews/skylit) · [Toolsuite](https://www.urbanessentialhub.com/reviews/toolsuite)
